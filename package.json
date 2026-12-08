@@ -1,0 +1,30 @@
+{
+  "name": "uc-worker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "多游戏统一第三方 OAuth/OpenID 认证中枢与一次性票据核销服务（Cloudflare Workers / uc.uaauu.com）",
+  "scripts": {
+    "dev": "wrangler dev --port 8790",
+    "types": "wrangler types",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src tests",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "hono": "^4.11.0",
+    "zod": "^4.6.0"
+  },
+  "devDependencies": {
+    "@cloudflare/vitest-plugin": "^1.10.3",
+    "eslint": "^10.0.0",
+    "prettier": "^3.5.0",
+    "typescript": "~5.9.0",
+    "typescript-eslint": "^8.26.0",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.171.0"
+  }
+}

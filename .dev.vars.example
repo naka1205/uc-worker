@@ -1,0 +1,13 @@
+# Copy to .dev.vars for local wrangler dev (never commit .dev.vars)
+QQ_APP_ID=
+QQ_APP_KEY=
+# Optional: JSON map of S2S HTTP fallback keys -> { secret, gameId }
+# Example: {"mir2_portal":{"secret":"replace_with_32_byte_random_hex","gameId":"mir2"}}
+UC_S2S_KEYS_JSON=
+# Reserved future providers:
+WECHAT_APP_ID=
+WECHAT_APP_SECRET=
+GOOGLE_CLIENT_ID=
+GOOGLE_CLIENT_SECRET=
+APPLE_CLIENT_ID=
+APPLE_CLIENT_SECRET=
