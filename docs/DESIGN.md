@@ -107,5 +107,5 @@
 | D1   | `uc-worker` 定位为纯后端无门户页面的多渠道统一认证中心，部署于 `https://uc.uaauu.com`，QQ 互联回调固定为 `https://uc.uaauu.com/back/qq`                                                                    | 已确认 |
 | D2   | 第一期采用轻状态认证中枢（仅 `UC_KV`，不建统一账号库），票据结构预留 `passportUid: string \| null` 支撑第二期平滑挂载 Cloudflare D1 升级统一通行证                                                         | 已确认 |
 | D3   | 同 Cloudflare 账号下各游戏 Worker 优先通过 Service Binding RPC（`UcAuthRpc.consumeTicket`）内网零延迟核销票据，同时提供 HMAC-SHA256 签名的 `POST /v1/internal/tickets/consume` 作为跨账号/本地独立联调通道 | 已确认 |
-| D4   | `uaauu.com` 与 `178887.xyz` 是否托管于同一 Cloudflare 账号（决定线上生产环境启用 Service Binding RPC 还是走 S2S HTTP 通道）                                                                                | 待确认 |
+| D4   | `uaauu.com` 与 `178887.xyz` 是否托管于同一 Cloudflare 账号（决定线上生产环境启用 Service Binding RPC 还是走 S2S HTTP 通道）                                                                                | 已确认 |
 | D5   | 除首期必选的 QQ 互联（`qq`）外，下一批优先接入的第三方渠道清单与优先级（如微信开放平台 `wechat`、Google、Steam）                                                                                           | 待确认 |
